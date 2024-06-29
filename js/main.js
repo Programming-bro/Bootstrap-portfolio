@@ -18,7 +18,7 @@ function main() {
         const mail = mailInp.value;
 
         if (!name || !mail) {
-            alert('Please Enter a Valid Name and Mail address');
+            alert('Please Enter a Valid Name and E-mail address');
             resultBody.style.display = 'none';
         }
         else {
